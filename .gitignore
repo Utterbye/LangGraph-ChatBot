@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+.env
+chatbot.db
+*.pyc
+check_models.py
